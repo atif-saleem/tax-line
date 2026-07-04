@@ -1,0 +1,21 @@
+# Runtime data
+/storage/sessions/*
+!/storage/sessions/.gitkeep
+/uploads/*
+!/uploads/.gitkeep
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
